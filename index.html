@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conversor de texto e código binário com uma elegante estética vitoriana.">
+    <title>O Telégrafo Binário</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="masthead">
+            <div class="ornament" aria-hidden="true"><span>◆</span></div>
+            <p class="edition">Estabelecido no ano de MDCCCLXXXVIII</p>
+            <h1>O Telégrafo Binário</h1>
+            <p class="subtitle">Conversões precisas para a distinta era das máquinas</p>
+            <div class="ornament ornament--bottom" aria-hidden="true"><span>❦</span></div>
+        </header>
+
+        <main>
+            <section class="intro" aria-labelledby="intro-title">
+                <span class="drop-cap" aria-hidden="true">C</span>
+                <div>
+                    <h2 id="intro-title">Correspondência codificada</h2>
+                    <p>Transcreva suas mensagens entre o alfabeto humano e a linguagem das engrenagens. Escolha um dos instrumentos abaixo e permita que a máquina faça o restante.</p>
+                </div>
+            </section>
+
+            <div class="converters">
+                <article class="converter-card">
+                    <header class="card-header">
+                        <span class="card-number">I</span>
+                        <div>
+                            <p class="eyebrow">Instrumento primeiro</p>
+                            <h2>Texto para binário</h2>
+                        </div>
+                    </header>
+
+                    <label for="text-input">Redija sua mensagem</label>
+                    <div class="input-wrap">
+                        <textarea id="text-input" placeholder="Escreva aqui sua correspondência..." spellcheck="true"></textarea>
+                        <span class="char-count" id="text-count">0 caracteres</span>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-button" id="to-binary" type="button">
+                            <span>Converter mensagem</span>
+                            <span aria-hidden="true">→</span>
+                        </button>
+                        <button class="text-button" data-clear="text" type="button">Limpar</button>
+                    </div>
+
+                    <div class="result-panel">
+                        <div class="result-heading">
+                            <span>Transcrição mecânica</span>
+                            <button class="copy-button" data-copy="binary-output" type="button" aria-label="Copiar código binário">Copiar</button>
+                        </div>
+                        <output id="binary-output" class="result" aria-live="polite">O resultado surgirá neste espaço.</output>
+                    </div>
+                </article>
+
+                <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+                <article class="converter-card">
+                    <header class="card-header">
+                        <span class="card-number">II</span>
+                        <div>
+                            <p class="eyebrow">Instrumento segundo</p>
+                            <h2>Binário para texto</h2>
+                        </div>
+                    </header>
+
+                    <label for="binary-input">Insira o código binário</label>
+                    <div class="input-wrap">
+                        <textarea id="binary-input" class="binary-input" placeholder="01001111 01101100 11100011..." spellcheck="false" inputmode="numeric"></textarea>
+                        <span class="char-count" id="binary-count">0 dígitos</span>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-button" id="to-text" type="button">
+                            <span>Decifrar código</span>
+                            <span aria-hidden="true">→</span>
+                        </button>
+                        <button class="text-button" data-clear="binary" type="button">Limpar</button>
+                    </div>
+
+                    <div class="result-panel">
+                        <div class="result-heading">
+                            <span>Mensagem revelada</span>
+                            <button class="copy-button" data-copy="text-output" type="button" aria-label="Copiar mensagem">Copiar</button>
+                        </div>
+                        <output id="text-output" class="result result--text" aria-live="polite">O resultado surgirá neste espaço.</output>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <footer>
+            <span aria-hidden="true">❧</span>
+            <p>Concebido com precisão, latão &amp; eletricidade</p>
+            <span aria-hidden="true">☙</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
